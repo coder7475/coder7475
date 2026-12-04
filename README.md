@@ -2,12 +2,12 @@
 
 I'm Robiul Hossain. A Software Engineer focused on scalable, secure, and high-performance systems.
 
-Experienced in backend and full stack development with TypeScript, Node.js, React, Next.js, PostgreSQL, MongoDB, Redis etc. Skilled in DevOps using AWS, Docker, Kubernetes, Nginx, GitHub Actions, Terraform, Terragrunt etc.
+Experienced in backend and full stack development with TypeScript, Rust, PostgreSQL, MongoDB, Redis, React, Next.js, React Native etc. Skilled in DevOps using AWS, Docker, Docker COmpose, Nginx, GitHub Actions, Terraform, Terragrunt etc.
 
 ## Current Focus
 
 - Backend & API development (TypeScript, Python, Rust)
-- Cloud/infrastructure (AWS, Docker, Terraform, Terragrunt, Kubernetes)
+- Cloud/infrastructure (AWS, Docker, Docker Compose, Terraform, Terragrunt)
 - Distributed systems, system design, data pipelines
 - Learning cybersecurity on TryHackMe
 
@@ -21,9 +21,9 @@ Grow into a **Distinguished Software Engineer** specializing in architecture, pl
 - **Backend**: Axum, Express, NestJS, RabbitMQ
 - **Frontend**: React, Next.js, React Native
 - **Databases**: PostgreSQL, MongoDB, Redis, ElasticSearch
-- **DevOps & Cloud**: Docker, AWS, Terraform, Terragrunt, Kubernetes, Nginx, Traefik, GitHub Actions
+- **DevOps & Cloud**: AWS, Docker, Docker Compose, Terraform, Terragrunt, Nginx, Traefik, GitHub Actions
 - **Testing**: Playwright, Jest, Vitest
-- **Monitoring**: Prometheus, Grafana
+- **Monitoring**: Prometheus, Grafana, Sentry
 - **Docs & APIs**: Swagger, Postman, Notion, Obsidian, Confluence
 - **Collaboration & Productivity**: Jira, Slack, Microsoft Teams
 
