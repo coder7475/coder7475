@@ -7,9 +7,8 @@ Experienced in backend and full stack development with TypeScript, Rust, Postgre
 ## Current Focus
 
 - Backend & API development (TypeScript, Python, Rust)
-- Cloud/infrastructure (AWS, Docker, Docker Compose, Terraform, Terragrunt)
-- Distributed systems, system design, data pipelines
-- Learning cybersecurity on TryHackMe
+- Distributed systems, system design leraning
+- Agentic Enginnering
 
 ## Goal
 
@@ -19,13 +18,14 @@ Grow into a **Distinguished Software Engineer** specializing in architecture, pl
 
 - **Languages**: TypeScript, JavaScript, SQL, Python, Rust
 - **Backend**: Axum, Express, NestJS, RabbitMQ
-- **Frontend**: React, Next.js, React Native
+- **Frontend**: Next.js, React, React Native
 - **Databases**: PostgreSQL, MongoDB, Redis, ElasticSearch
 - **DevOps & Cloud**: AWS, Docker, Docker Compose, Terraform, Terragrunt, Nginx, Traefik, GitHub Actions
 - **Testing**: Playwright, Jest, Vitest
 - **Monitoring**: Prometheus, Grafana, Sentry
 - **Docs & APIs**: Swagger, Postman, Notion, Obsidian, Confluence
 - **Collaboration & Productivity**: Jira, Slack, Microsoft Teams
+- **Tools**: linux, neovim, tmux, agy-cli, opencode, claude code, openspec etc
 
 ## Profiles
 
